@@ -215,7 +215,7 @@ A short demo video demonstrating:
 * Real-time transcription
 * Stop recording behavior
 
-📺 **Demo link:** *(add YouTube or Drive link here)*
+📺 **Demo link:** *([Drive link here](https://drive.google.com/file/d/1SlnjiuwUCGzN2nIu41DLOaJINebsXN_j/view?usp=sharing))*
 
 ---
 
